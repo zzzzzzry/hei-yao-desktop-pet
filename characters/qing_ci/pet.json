@@ -1,0 +1,101 @@
+{
+  "version": "2.1",
+  "character": "qing_ci",
+  "display_name": "青瓷",
+  "cell_width": 192,
+  "cell_height": 256,
+  "cols": 8,
+  "rows": 15,
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "waving": {
+      "row": 3,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 8,
+      "fps": 8,
+      "loop": false
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "fps": 8,
+      "loop": false
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "running": {
+      "row": 7,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "review": {
+      "row": 8,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "idle-variant": {
+      "row": 9,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "directional": {
+      "row": 10,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "pose": {
+      "row": 11,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "sit": {
+      "row": 12,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "look-up": {
+      "row": 13,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    "turn-around": {
+      "row": 14,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    }
+  }
+}
